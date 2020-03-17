@@ -3,8 +3,8 @@
 
 ## Estudiantes:
 
-Freddy Armando Fallas Garro
-Jonathan Rodriguez 
+Freddy Armando Fallas Garro.
+Jonathan Rodriguez. 
 
 
 ## Curso:
