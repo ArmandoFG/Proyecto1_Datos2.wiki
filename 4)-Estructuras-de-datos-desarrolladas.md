@@ -1,1 +1,2 @@
-Describir estructuras
+Para almacenar los datos en el garbage collector tanto de la computadora donde se use la biblioteca y el servidor remoto, se
+hizo uso de una lista enlazada la cual fue desarrollada por los integrantes del grupo, en el cual se pasan los parámetros necesarios previamente dichos en la especificación del proyecto y a la vez se desarrollaron los métodos ya sea para agregar nuevos datos, borrarlos y obtenerlos.
