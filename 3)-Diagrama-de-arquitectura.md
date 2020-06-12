@@ -1,1 +1,1 @@
-Insertar diagrama
+![](https://github.com/ArmandoFG/Proyecto1_Datos2/blob/master/Diagrama%20de%20arquitectura.png)
