@@ -1,1 +1,3 @@
-Insertar diagrama
+![](https://github.com/ArmandoFG/Proyecto1_Datos2/blob/master/Diagrama%20de%20clases.jpg)
+
+En el diagrama se muestra como el código ingresado se parsea para poder crear los punteros,luego dichas direcciones son almacenadas en el garbage collector para que en el heapVisualizer se pueda ver que se tiene almacenados, ademas este ultimo permite conectar al servidor para usar la memoria del servidor. También existe una lista en el garbage collector para almacenar cada dirección, dicha lista esta compuesto de nodos que guardan la dirección y el numero de referencias.
